@@ -1,1 +1,2 @@
 this example is done by developer 2 and commited.
+this is changed and pushed, but keeping example1 in stash.
